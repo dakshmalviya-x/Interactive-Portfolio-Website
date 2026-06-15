@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daksh Malviya Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <img src="images/profile.jpeg" alt="Daksh Malviya" class="profile-pic">
+
+        <h1 id="welcome">
+            Daksh Malviya
+        </h1>
+
+        <p class="role">
+            Web Developer | CSE Student
+        </p>
+
+        <button id="themeBtn">
+            🌙 Dark Mode
+        </button>
+
+    </header>
+
+
+    <!-- About Section -->
+    <section>
+
+        <h2>About Me</h2>
+
+        <button id="aboutBtn">
+            Show / Hide About
+        </button>
+
+        <p id="about">
+            Hello! I am Daksh Malviya, a Computer Science student and aspiring Web Developer.
+            I enjoy learning HTML, CSS, JavaScript and building modern websites.
+        </p>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section>
+
+        <h2>Skills</h2>
+
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>C++</li>
+            <li>DSA</li>
+        </ul>
+
+    </section>
+
+
+    <!-- Contact Form -->
+    <section>
+
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+            >
+
+            <textarea
+                id="message"
+                placeholder="Enter your message"
+            ></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+        <p id="error"></p>
+        <p id="success"></p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
